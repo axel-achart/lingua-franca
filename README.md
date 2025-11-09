@@ -1,78 +1,52 @@
 # 🌍 Lingua Franca Translate
 
-**Lingua Franca** is a fast and intuitive multilingual translation web application built with **Flask**, **JavaScript**, and an unofficial, free **Google Translate API**.
+**Lingua Franca** is a sleek and rapid multilingual translator web application, developed with **Flask**, **JavaScript**, and an unofficial, free **Google Translate API**.  
+It offers seamless translation between dozens of languages, featuring instant text-to-speech and a modern user interface.
 
 ---
 
 ## 🔧 Overview
 
-This project was developed as part of my academic training and aims to demonstrate how to build a web application that integrates a third-party API using **Flask** as a backend framework.
+Designed during academic training, this project demonstrates how to integrate third-party APIs into a responsive web application using **Flask** for backend processing.
 
-The app enables users to:
+**Key user features:**
 - Translate text between multiple languages
-- Swap source and target languages with one click
-- Hear the translated text via browser-based text-to-speech
-- Enjoy a clean, responsive, and interactive interface thanks to **HTML**, **CSS**, and **JavaScript**
+- Instantly swap source and target language
+- Listen to translated text with browser-powered text-to-speech
+- Intuitive, responsive design built with **HTML**, **CSS**, and **JavaScript**
 
 ---
 
 ## 🔁 How It Works
 
-1. The user enters text and selects the source and target languages.
-2. The text is sent from the frontend to the Flask backend.
-3. Flask communicates with the **Google Translate API**, passing the input text and language parameters.
-4. The API returns the translated text.
-5. Flask processes and returns the translation to the frontend.
-6. Optionally, the user can click the "speak" button to hear the translated text aloud.
+1. User inputs text and selects languages.
+2. The frontend sends a translation request to the Flask backend.
+3. Flask relays this to the unofficial **Google Translate API** and awaits a response.
+4. The API returns the translation.
+5. Flask serves the result back to the frontend.
+6. The user can activate text-to-speech for the translated text.
 
 ---
 
 ## 🧠 Technologies Used
 
 - **Python**
-- **Flask**: A lightweight Python web framework used to handle routing and server-side logic.
-- **Google Translate API**: A free and unofficial translation API used by Chrome. It enables programmatic access to Google’s translation service.
-- **HTML / CSS / JavaScript**: For building a responsive, user-friendly interface and adding interactive features.
+- **Flask** — Lightweight backend web framework for handling requests and routing
+- **Google Translate API** — Unofficial, free endpoint powering the translations
+- **HTML / CSS / JavaScript** — Responsive and interactive UI/UX
 
-> ⚠️ **Note:** This is an unofficial API and may stop working if Google decides to restrict it.
-
----
-
-## 📸 Preview
-
-![screenshot](static/screen_translator.jpg)
+> ⚠️ **Note:** As this app relies on an unofficial endpoint, service reliability depends on Google's policies and may change.
 
 ---
 
 ## 📂 Project Structure
-
-lingua-franca/</br>
-├── app.py</br>
-├── requirements.txt</br>
-├── .gitignore</br>
-├── static/</br>
-│ ├── style.css</br>
-│ ├── script.js</br>
-│ └── logo.jpg</br>
-├── templates/</br>
+lingua-franca/ </br>
+├── app.py </br>
+├── requirements.txt </br>
+├── .gitignore </br>
+├── static/ </br>
+│ ├── style.css </br>
+│ ├── script.js </br>
+│ └── logo.jpg </br>
+├── templates/ </br>
 │ └── index.html
-
----
-
-## ⚙️ Local Installation
-
-1. **Clone the repository**
-```bash
-git clone https://github.com/yourusername/lingua-franca.git
-cd lingua-franca
-
-python -m venv venv
-
-### Windows
-.\venv\Scripts\activate
-### macOS / Linux
-source venv/bin/activate
-
-pip install -r requirements.txt
-
-python app.py
